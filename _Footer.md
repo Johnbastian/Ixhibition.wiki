@@ -1,1 +1,0 @@
-&#169;2015, Johnbastian Emilianus
