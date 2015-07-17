@@ -26,3 +26,9 @@ ixb.setLoopCount(1);
 //Or
 ixb.setLoopCount("infinite");
 ```
+
+##Fading
+It is possible to indicate whether fading in and/or out is desired, which occurs during the full duration of the phaseIn and phaseOut values respectively: 2 parameters are required, the first parameter being for phaseIn and the second being for phaseOut.
+```javascript
+ixb.setFade(true, true);
+```
