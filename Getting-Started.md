@@ -19,4 +19,4 @@ Javascript: `var ixb = Ixhibition("myGallery");`
 
 ##Logic
 The following example provides a general overview of the logic used by Ixhibition:
-<img src="Diagrams/TimeGraph.jpeg"/>
+![](https://github.com/Johnbastian/Ixhibition/blob/master/Diagrams/TimeGraph.jpeg)
