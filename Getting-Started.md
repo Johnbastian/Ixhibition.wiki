@@ -15,3 +15,8 @@ CSS: `#myGallery{ height: 360px; width: 640px; }`
 HTML: `<div id="myGallery"></div>`
 
 Javascript: `var ixb = Ixhibition("myGallery");`
+
+
+##Logic
+The following example provides a general overview of the logic used by Ixhibition:
+<img src="Diagrams/TimeGraph.jpeg"/>
