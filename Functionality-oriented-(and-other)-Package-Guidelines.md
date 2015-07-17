@@ -4,4 +4,4 @@ Packages that provide additional functionality with or without animation sets sh
 
 2. The package may be dependent on other APIs and/or Libraries, and therefore this should be made clear within the package documentation, and possibly resolve the dependancies itself by appending the required scripts to the DOM upon package instantiation.
 
-3. Animations should follow the [Animation Package Guidelines](https://github.com/Johnbastian/Ixhibition/wiki/Animation-oriented-Package-Guidelines) and provide (public) functions regardlessly.
+3. Animations should follow the [Animation-oriented Package Guidelines](https://github.com/Johnbastian/Ixhibition/wiki/Animation-oriented-Package-Guidelines) and provide (public) functions regardlessly.
