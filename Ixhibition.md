@@ -1,4 +1,4 @@
-<img src="https://github.com/Johnbastian/Ixhibition/blob/master/Site/images/IxhibitionLogoTitle.png" height="200px" />
+<img src="https://github.com/Johnbastian/Ixhibition/blob/master/Site/images/IxhibitionLogoTitle.png" width="100%" />
 ----------------------------
 *Image Exhibition*
 
