@@ -12,6 +12,8 @@
 
 * [Restarting](https://github.com/Johnbastian/Ixhibition/wiki/Restarting)
 
+[Performance and Optimisation](https://github.com/Johnbastian/Ixhibition/wiki/Performance-and-Optimisation)
+
 [Creating Packages (Add-ons)](https://github.com/Johnbastian/Ixhibition/wiki/Creating-Packages-(Add-ons))
 
 * [Animation oriented Package Guidelines](https://github.com/Johnbastian/Ixhibition/wiki/Animation-oriented-Package-Guidelines)
