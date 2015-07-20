@@ -12,7 +12,7 @@
 
 * [Restarting](https://github.com/Johnbastian/Ixhibition/wiki/Restarting)
 
-[Performance and Optimisation](https://github.com/Johnbastian/Ixhibition/wiki/Performance-and-Optimisation)
+[Performance, Optimisation and Odd Behaviour](https://github.com/Johnbastian/Ixhibition/wiki/Performance,-Optimisation-and-Odd-Behaviour)
 
 [Creating Packages (Add-ons)](https://github.com/Johnbastian/Ixhibition/wiki/Creating-Packages-(Add-ons))
 
