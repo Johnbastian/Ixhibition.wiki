@@ -1,5 +1,6 @@
 <img src="https://github.com/Johnbastian/Ixhibition/blob/master/Site/images/IxhibitionLogoTitle.png" width="100%" />
 ----------------------------
+
 *Image Exhibition*
 
 A Javascript generated CSS3 Animation based image gallery, providing control over the animation of transitioning/seguing of slides.
