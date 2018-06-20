@@ -1,4 +1,4 @@
-##Saving
+## Saving
 It is possible to save a preset and load it later. To do so, the `saveOption(keyname, callback)` function is used. The function requires 2 parameters: a preset *keyname* as a string, and a *callback* function which accepts a single parameter and must return an object.
 
 <br />The object provided (from the parameter) is a data object containing the following attributes:
@@ -62,13 +62,13 @@ ixb.saveOption("test-option", function(data){
 ```
 
 
-##Loading
+## Loading
 If a preset has been saved, then the `loadOption(keyname)` function can be used to load it, given the associate keyname:
 ```javascript
 ixb.loadOption("test-option");
 ```
 
-####Defaults
+#### Defaults
 A set of default animation options are provided:
 
 Option | Description
